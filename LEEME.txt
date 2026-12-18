@@ -1,0 +1,37 @@
+ASISTENTE RIC — APP INSTALABLE (Android y iPhone)
+==================================================
+
+Contenido de esta carpeta
+- index.html             La app (calculadora, buscador de pliegos y textos).
+- manifest.webmanifest   Nombre, colores e ícono de la app.
+- sw.js                  Guarda la app en el celular para que funcione sin señal.
+- icons/                 Íconos.
+
+IMPORTANTE: para instalarla en un celular, la carpeta tiene que estar publicada en
+un sitio web con https. Si abres index.html con doble clic funciona en el PC,
+pero no se puede instalar.
+
+1. Publicarla gratis con GitHub Pages
+   a) Crea una cuenta en github.com.
+   b) Crea un repositorio nuevo, por ejemplo "asistente-ric" (público).
+   c) Usa "Add file > Upload files" y sube TODO el contenido de esta carpeta,
+      incluida la carpeta icons.
+   d) En Settings > Pages, elige "Deploy from a branch", rama "main", carpeta "/ (root)".
+   e) En unos minutos queda en: https://TU-USUARIO.github.io/asistente-ric/
+
+2. Instalarla en el celular de cada ayudante
+   Android (Chrome): abrir el enlace y tocar "Instalar" (o menú ⋮ > Instalar app).
+   iPhone (Safari):  abrir el enlace, tocar Compartir > "Agregar a pantalla de inicio".
+   Después de abrirla una vez con señal, funciona sin conexión.
+
+3. Publicar una actualización
+   a) Reemplaza index.html con la versión nueva.
+   b) Abre sw.js y cambia la línea VERSION, por ejemplo de 'asistente-ric-v1.0'
+      a 'asistente-ric-v1.1'.
+   c) Sube ambos archivos. Los celulares reciben la versión nueva la próxima vez
+      que abran la app con señal.
+
+Notas
+- El chat con IA de la pestaña "Preguntar" solo funciona dentro de Claude. En la app
+  instalable, esa pestaña responde con la calculadora y el buscador de los pliegos.
+- Los resultados son una guía. El proyecto lo revisa y firma el instalador autorizado.

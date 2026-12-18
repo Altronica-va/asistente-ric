@@ -1,0 +1,17 @@
+{
+  "name": "Asistente RIC para electricistas",
+  "short_name": "Asistente RIC",
+  "description": "Cálculo de motores, alimentadores y caída de tensión según los pliegos RIC de la SEC, con buscador de normativa.",
+  "lang": "es-CL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17191c",
+  "theme_color": "#17191c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
